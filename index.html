@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>A Journey</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="c"></canvas>
+<div id="fallback"><p>This world needs WebGL.<br>Please open it in an up-to-date browser.</p></div>
+<button id="prev" class="nav" aria-label="Back">&#8249;</button>
+<button id="next" class="nav" aria-label="Forward">&#8250;</button>
+<p id="hint">Scroll, swipe or tap to follow her</p>
+<p id="msg"></p>
+<button id="beyond"><span></span><em>Go Beyond the Mountains</em></button>
+<p id="final"></p>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="js/config.js"></script>
+<script src="js/world.js"></script>
+<script src="js/people.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
